@@ -1,0 +1,80 @@
+Feature,Data_Type,Missing_Count,Missing_Percentage,Meaning
+MSSubClass,Categorical,0,0.0,Type of dwelling based on building classification.
+MSZoning,Categorical,0,0.0,General zoning classification of the property.
+LotFrontage,Numerical,259,17.73972602739726,"Length of the property connected to the street, in feet."
+LotArea,Numerical,0,0.0,"Total land area of the property, in square feet."
+Street,Categorical,0,0.0,Type of road access to the property.
+Alley,Categorical,1369,93.76712328767123,Type of alley access to the property.
+LotShape,Categorical,0,0.0,General shape of the property.
+LandContour,Categorical,0,0.0,Flatness and physical contour of the property.
+Utilities,Categorical,0,0.0,Type of utilities available to the property.
+LotConfig,Categorical,0,0.0,Configuration of the property lot.
+LandSlope,Categorical,0,0.0,Slope of the property.
+Neighborhood,Categorical,0,0.0,Physical location of the property within Ames.
+Condition1,Categorical,0,0.0,Proximity to important roads or other nearby conditions.
+Condition2,Categorical,0,0.0,"Additional proximity conditions, if applicable."
+BldgType,Categorical,0,0.0,Type of dwelling structure.
+HouseStyle,Categorical,0,0.0,Style of the house.
+OverallQual,Numerical,0,0.0,"Overall material and finish quality, rated from 1 to 10."
+OverallCond,Numerical,0,0.0,"Overall condition of the house, rated from 1 to 10."
+YearBuilt,Numerical,0,0.0,Original construction year.
+YearRemodAdd,Numerical,0,0.0,Year of the most recent remodeling or addition.
+RoofStyle,Categorical,0,0.0,Type of roof design.
+RoofMatl,Categorical,0,0.0,Roof material.
+Exterior1st,Categorical,0,0.0,Primary exterior covering material.
+Exterior2nd,Categorical,0,0.0,Secondary exterior covering material.
+MasVnrType,Categorical,872,59.726027397260275,Type of masonry veneer used on the exterior.
+MasVnrArea,Numerical,8,0.547945205479452,"Masonry veneer area, in square feet."
+ExterQual,Categorical,0,0.0,Quality of the exterior materials.
+ExterCond,Categorical,0,0.0,Current condition of the exterior materials.
+Foundation,Categorical,0,0.0,Type of foundation.
+BsmtQual,Categorical,37,2.5342465753424657,Height and quality of the basement.
+BsmtCond,Categorical,37,2.5342465753424657,General condition of the basement.
+BsmtExposure,Categorical,38,2.6027397260273974,Walkout or garden-level basement exposure.
+BsmtFinType1,Categorical,37,2.5342465753424657,Quality of the basement's first finished area.
+BsmtFinSF1,Numerical,0,0.0,"Finished basement area of type 1, in square feet."
+BsmtFinType2,Categorical,38,2.6027397260273974,Quality of the basement's second finished area.
+BsmtFinSF2,Numerical,0,0.0,"Finished basement area of type 2, in square feet."
+BsmtUnfSF,Numerical,0,0.0,"Unfinished basement area, in square feet."
+TotalBsmtSF,Numerical,0,0.0,"Total basement area, in square feet."
+Heating,Categorical,0,0.0,Type of heating system.
+HeatingQC,Categorical,0,0.0,Quality and condition of the heating system.
+CentralAir,Categorical,0,0.0,Whether the house has central air conditioning.
+Electrical,Categorical,1,0.0684931506849315,Type of electrical system.
+1stFlrSF,Numerical,0,0.0,"First-floor area, in square feet."
+2ndFlrSF,Numerical,0,0.0,"Second-floor area, in square feet."
+LowQualFinSF,Numerical,0,0.0,"Low-quality finished living area, in square feet."
+GrLivArea,Numerical,0,0.0,"Above-ground living area, in square feet."
+BsmtFullBath,Numerical,0,0.0,Number of full bathrooms in the basement.
+BsmtHalfBath,Numerical,0,0.0,Number of half bathrooms in the basement.
+FullBath,Numerical,0,0.0,Number of full bathrooms above ground.
+HalfBath,Numerical,0,0.0,Number of half bathrooms above ground.
+BedroomAbvGr,Numerical,0,0.0,Number of bedrooms above ground.
+KitchenAbvGr,Numerical,0,0.0,Number of kitchens above ground.
+KitchenQual,Categorical,0,0.0,Quality of the kitchen.
+TotRmsAbvGrd,Numerical,0,0.0,"Total number of rooms above ground, excluding bathrooms."
+Functional,Categorical,0,0.0,Overall functionality of the house.
+Fireplaces,Numerical,0,0.0,Number of fireplaces.
+FireplaceQu,Categorical,690,47.26027397260274,Quality of the fireplace.
+GarageType,Categorical,81,5.5479452054794525,Location and type of garage.
+GarageYrBlt,Numerical,81,5.5479452054794525,Year the garage was built.
+GarageFinish,Categorical,81,5.5479452054794525,Interior finish of the garage.
+GarageCars,Numerical,0,0.0,Garage capacity in number of cars.
+GarageArea,Numerical,0,0.0,"Garage area, in square feet."
+GarageQual,Categorical,81,5.5479452054794525,Quality of the garage.
+GarageCond,Categorical,81,5.5479452054794525,Condition of the garage.
+PavedDrive,Categorical,0,0.0,Type of driveway pavement.
+WoodDeckSF,Numerical,0,0.0,"Wood deck area, in square feet."
+OpenPorchSF,Numerical,0,0.0,"Open porch area, in square feet."
+EnclosedPorch,Numerical,0,0.0,"Enclosed porch area, in square feet."
+3SsnPorch,Numerical,0,0.0,"Three-season porch area, in square feet."
+ScreenPorch,Numerical,0,0.0,"Screen porch area, in square feet."
+PoolArea,Numerical,0,0.0,"Swimming pool area, in square feet."
+PoolQC,Categorical,1453,99.52054794520548,Quality of the swimming pool.
+Fence,Categorical,1179,80.75342465753424,Quality and type of fencing.
+MiscFeature,Categorical,1406,96.30136986301369,Additional property feature not covered elsewhere.
+MiscVal,Numerical,0,0.0,"Value of miscellaneous property features, in dollars."
+MoSold,Numerical,0,0.0,Month in which the property was sold.
+YrSold,Numerical,0,0.0,Year in which the property was sold.
+SaleType,Categorical,0,0.0,Type of property sale.
+SaleCondition,Categorical,0,0.0,Condition and circumstances of the sale.
